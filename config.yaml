@@ -1,0 +1,16 @@
+project_name: WAFSim Pro
+replay_speed: 1.0  # seconds between packets
+plugin_directory: plugins/
+log_encryption_key: auto  # or provide a hex key
+ai_model: gpt2
+visualization:
+  enable: true
+  style: timeline
+rules:
+  static:
+    - id: R1
+      pattern: "admin"
+    - id: R2
+      pattern: "SELECT"
+    - id: R3
+      pattern: "UNION"
